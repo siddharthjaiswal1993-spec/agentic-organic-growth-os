@@ -142,9 +142,19 @@ This is an independent product strategy and prototype project. It is not affilia
 
 ---
 
+## What I Built
+
+| Artifact | Description |
+|---|---|
+| 12 product docs | Complete strategy covering market shift, category thesis, PRDs, agent architecture, personas, workflows, governance, and roadmap |
+| 10-page prototype | React + Vite + TypeScript app covering all major platform surfaces from AI search visibility to growth sprint planner |
+| Standard portfolio docs | PORTFOLIO_AUDIT, PRODUCT_THESIS, WHAT_I_BUILT, OUTCOME_MODEL, AI_PRODUCT_JUDGMENT |
+
+---
+
 ## Author
 
-**Siddharth Jaiswal** — Principal Product Manager
+**Siddharth Jaiswal** — Product Manager
 
 - GitHub: [github.com/siddharthjaiswal1993-spec](https://github.com/siddharthjaiswal1993-spec)
-- LinkedIn: [linkedin.com/in/siddharthjaiswal](https://linkedin.com/in/siddharthjaiswal)
+- LinkedIn: [linkedin.com/in/sidjais](https://linkedin.com/in/sidjais)
