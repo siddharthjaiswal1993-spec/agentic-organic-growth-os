@@ -36,7 +36,7 @@ I built this project to explore what a purpose-built platform for this problem s
 
 ---
 
-## How This Reflects Principal PM Thinking
+## Product Thinking Demonstrated
 
 - **User-first:** All platform design decisions start from a job-to-be-done, not a feature idea
 - **Strategic clarity:** The product strategy memo articulates a clear market shift (SEO to AI discovery) and positions the product against a specific structural opportunity
