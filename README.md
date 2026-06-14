@@ -1,6 +1,6 @@
 # Agentic Organic Growth OS
 
-> An AI-native platform concept that shows how marketing, content, SEO, GEO, brand governance, expert workflows, and organic growth can become agentic through coordinated AI agents and human-in-the-loop review.
+> Coordinated agent platform for content strategy, SEO/GEO visibility, brand governance, and expert-reviewed publishing — from market signal to published content with human approval at every quality gate.
 
 [![Portfolio Project](https://img.shields.io/badge/type-portfolio%20project-blue)](.)
 [![Status](https://img.shields.io/badge/status-concept%20%2B%20prototype-green)](.)
@@ -139,6 +139,18 @@ Prototype runs at `http://localhost:5173`
 ## Portfolio Note
 
 This is an independent product strategy and prototype project. It is not affiliated with any company, employer, or proprietary research initiative. All market observations are based on publicly available information and the author's own analysis. All data shown in the prototype is synthetic mock data created for demonstration purposes.
+
+---
+
+## Build / Maintain / Improve / Kill
+
+**Build** — Real AI search visibility measurement (GEO gap detection requires live API integrations with ChatGPT, Gemini, Perplexity, and Google AI Overviews — none of which are available without real infrastructure). Without live measurement, the core intelligence loop cannot function.
+
+**Maintain** — The brand governance layer: voice, citation, and factual accuracy checks before any content reaches approval. This is the product's quality floor and the reason enterprises would trust it with content that carries their brand.
+
+**Improve** — Expert matching quality. The current model routes by domain fit and availability. A production system weights by quality history, past content performance, and subject-matter depth per topic cluster.
+
+**Kill** — Content generation without expert review for high-stakes or factual claims. Fully automated content that skips the human review gate produces brand and accuracy risk faster than it produces content volume.
 
 ---
 
