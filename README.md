@@ -130,12 +130,6 @@ Prototype runs at `http://localhost:5173`
 
 ---
 
-## Screenshots
-
-> Prototype screenshots will be added to `/assets/screenshots/` after initial demo run.
-
----
-
 ## Portfolio Note
 
 This is an independent product strategy and prototype project. It is not affiliated with any company, employer, or proprietary research initiative. All market observations are based on publicly available information and the author's own analysis. All data shown in the prototype is synthetic mock data created for demonstration purposes.
